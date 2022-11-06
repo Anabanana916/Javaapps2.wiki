@@ -17,19 +17,27 @@ The features of the application are as follows:
 Insert sufficient screen shots to illustrate that all the features work.
 
 ### Main Menu
-![Main Menu Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/MainMenu.png)
+![image](https://user-images.githubusercontent.com/114746439/200176135-99645307-9d50-4a18-b472-828c307b2a98.png)
 
 ### Main Menu Print All Songs
-![Print All Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintAllSongs.png)
+![image](https://user-images.githubusercontent.com/114746439/200176278-c91438d8-10d9-4aa2-ad70-e63c956a0713.png)
 
 ### Add Song
-![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
+![image](https://user-images.githubusercontent.com/114746439/200176362-400c4f77-7431-414e-9143-a8dbad01d17d.png)
+
+![image](https://user-images.githubusercontent.com/114746439/200176461-f9728fff-9abc-4eba-acc7-6178e47d8ed9.png)
+
+![image](https://user-images.githubusercontent.com/114746439/200176530-b3c08ac7-0b7f-4072-9365-4c8b63ab18fd.png)
+
+![image](https://user-images.githubusercontent.com/114746439/200176566-a7cf74cd-2067-4b63-b2f6-c9b773befd32.png)
 
 ### Delete Song
-![Delete Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/DeleteSong.png)
+![image](https://user-images.githubusercontent.com/114746439/200176694-91b26619-4586-4ffd-be81-fc7f034b34a9.png)
+
+![image](https://user-images.githubusercontent.com/114746439/200176736-2d4e0930-55d6-4c1e-b128-207e0db53a0a.png)
 
 ### Print Top Songs
-![Print Top Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintTopSongs.png)
+![image](https://user-images.githubusercontent.com/114746439/200177115-c8d48c5c-80ad-4e56-a29d-d76896b87f7b.png)
 
 ### Black Box Tests on Menu Choice
 
