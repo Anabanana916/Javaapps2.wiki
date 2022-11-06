@@ -39,6 +39,9 @@ Insert sufficient screen shots to illustrate that all the features work.
 ### Print Top Songs
 ![image](https://user-images.githubusercontent.com/114746439/200177115-c8d48c5c-80ad-4e56-a29d-d76896b87f7b.png)
 
+### Quit Application
+![image](https://user-images.githubusercontent.com/114746439/200177641-ccbe33e8-5544-4a50-b683-510eee1bb4ac.png)
+
 ### Black Box Tests on Menu Choice
 
 You need to test all the valid choices in the menu such as 1 to 5 and a values < 1 and > 5, and
