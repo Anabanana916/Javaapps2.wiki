@@ -44,19 +44,19 @@ Insert sufficient screen shots to illustrate that all the features work.
 
 ### Black Box Tests on Menu Choice
 
-You need to test all the valid choices in the menu such as 1 to 5 and a values < 1 and > 5, and
-a value that is not a valid integer.
+Testing all the valid choices in the menu such from 1 to 5 and
+values that are not valid.
 
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Menu Choice | choice = 1 | Add Song Called | Add Song called | ok |
-| Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok |
-| Menu Choice | choice = 3 | Print All Song Called | Print All called | ok |
-| Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok |
-| Menu Choice | choice = 5 | Quit App | Quit App | ok |
-| Menu Choice | choice = 0 | Error Message | Error Message | and try again |
+| Menu Choice | choice = 1 | Add new song called | Add New Song called | ok |
+| Menu Choice | choice = 2 | Delete song Called | Delete Song called | ok |
+| Menu Choice | choice = 3 | Print list of songs Called | Print All called | ok |
+| Menu Choice | choice = 4 | Print list of top songs Called | Print Pops called | ok |
+| Menu Choice | choice = 5 | Quit App | Quit App Called | ok |
+| Menu Choice | choice = 0 | Error Message | Created error message displayed | returned to main menu |
 | Menu Choice | choice = 6 | Error Message | Error Message | and try again |
-| Menu Choice | choice = "one" | Error Message | Error Message | and try again |
+| Menu Choice | choice = "one" | Error Message | Created error message displayed | returned to main menu |
 
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
