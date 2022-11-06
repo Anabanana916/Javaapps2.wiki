@@ -11,12 +11,11 @@ This is a basic console application that will emulate the main features of a mus
 ## Main Features
 The features of the application are as follows:
 1. Add a new song to the song list
-2. Remove a song from the song list
+2. Delete a song from the song list
 3. Print a list of all the stored songs
 4. Print a list of songs over a number of plays determined by the user.
 
 ## Testing
-Insert sufficient screen shots to illustrate that all the features work.
 
 ### Main Menu
 ![image](https://user-images.githubusercontent.com/114746439/200176135-99645307-9d50-4a18-b472-828c307b2a98.png)
@@ -60,50 +59,67 @@ values that are not valid.
 | Menu Choice | choice = 6 | Error Message | Error Message | and try again |
 | Menu Choice | choice = "one" | Created error message displayed | Error Message | and try again |
 
-### Black Box Tests on Add Song
+### Black Box Tests on Add new song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 | Add title | title="Title" | Adds song title and then creates artist prompt | Adds song title and then creates artist prompt | ok |
 | Add artist| artist="Artist" | Adds artist and then creates number of plays prompt | Adds artist and then creates number of plays prompt | ok |
 | Add number of plays| plays=99999 | Add number of plays and then creates return to menu prompt | Add number of plays and then creates return to menu prompt | ok |
-| Would you like to add another song(1) or return to main menu(2)?: | choice 1 | Return to start of Add song | Returns to start of Add song | ok |
-| Would you like to add another song(1) or return to main menu(2)?: | choice 2 | Return to main menu | Returns to main menu | ok |
-| Would you like to add another song(1) or return to main menu(2)?: | 0 | Error Message | Error Message | try again |
-| Would you like to add another song(1) or return to main menu(2)?: | main menu | Error Message | Error Message | try again |
+| Add another song(1): | choice 1 | Return to start of Add song | Returns to start of Add song | ok |
+| Return main menu(2)?: | choice 2 | Return to main menu | Returns to main menu | ok |
+| Add another song(1) or return main menu(2)?: | 0 | Error Message | Error Message | try again |
+| Add another song(1) or return main menu(2)?: | main menu | Error Message | Error Message | try again |
 
-### Black Box Tests on Remove Song
+### Black Box Tests on Delete Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 | Delete Song Called from Main Menu | Main Menu choice 3 | Prints song names and artists and user input prompt | Prints song names and artists and user input prompt | ok |
-| Remove Song | enters song name | User check prompt | User check prompt | ok |
-| Remove Song | enters song name | Error Message |  |  |
-| Remove Song | enters song name | Error Message |  |  |
+| Select song to delete | enters song name | User check prompt | User check prompt | ok |
+| Delete Song | choice = 1 | Deletes song and menu prompt | Removes song and menu prompt | ok |
+| Do not Delete Song | choice = 2 | Returns to Delete Song | Returns to Remove Song |  |
+| Neither | choice = yes | Error Message | Error message | try again |
+| Neither | choice = 7 | Returns to top of delete menu | Returns to top of delete menu | try again |
+| Delete another song(1): | choice 1 | Return to start of Delete song | Returns to start of Delete song | ok |
+| Return main menu(2)?: | choice 2 | Return to main menu | Returns to main menu | ok |
+| Delete another song(1) or return main menu(2)?: | 0 | Error Message | Error Message | try again |
+| Delete another song(1) or return main menu(2)?: | main menu | Error Message | Error Message | try again |
 
-### Black Box Tests on Print Songs
+### Black Box Tests on Print list of songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Print All | choice=3 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000 | 2 Songs Printed |   |   |
-| Print Top Songs | plays = 0 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000,000 | 0 Songs Printed |   |   |
+| Print All | choice=3 | 10 Songs Printed | 10 Songs Printed | ok |
+| Return to menu | choice=any number | return to menu | return to menu | ok |
+| Return to menu | choice=any character | error message | error message | try again |
 
-### Black Box Tests on Quit
+
+### Black Box Tests on Print list of top songs
+| Test  | Data  | Expected Result | Actual Result | Comment |
+|-------|-------|-----------------|---------------|---------|
+| Print Top Songs | (0 added songs) min number of plays = 0 | 8 Songs Printed | 8 Songs Printed | ok |
+| Print Top Songs | (2 added songs) min number of plays = 0 | 10 Songs Printed | 10 Songs Printed | ok |
+| Print Top Songs | min number of plays = 1,000,000 | 3 Songs Printed | 3 Songs Printed | ok |
+| Print Top Songs | min number of plays = 1,000,000,000 | 0 Songs Printed | 0 Songs Printed | ok |
+| Return to menu | choice=any number | return to menu | return to menu | ok |
+| Return to menu | choice=any character | error message | error message | try again |
+
+### Black Box Tests on Quit App
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 | Quit application | choice=yes | Closes app | Closes app | ok |
 | Return to Main Menu from quit | choice=no | Return to Main Menu | Return to Main Menu | ok |
 | Picking neither | choice=0 | Error message | Return to Main Menu | else comment covers incorrect input and treats is as choice=no |
 | Picking neither | choice=cheese | Error message | Return to Main Menu | else comment covers incorrect input and treats is as choice=no |
+| Picking neither | choice=enter button | Error message | Error message | Try again |
 
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
 
-1. One improvement I could make to the code is replacing the large number of "if" and "else" statements with a "switch" statement loops and "breaks" instead. Not only would this clean up the code, but it would also speed up the function of the application. I had a number of "if-else" statements, some of which being nested which created issues when testing and made it difficult to navigate the code when fixing the issue. If I were to make use of "switch" statements and more "breaks" throughout the code, I could have made a looping function (or rather better ones than what I made use of) which would allow for the same navigation function I created but with simpler code that would not only perform better but make maintenance and fixie bugs far easier. I had not included "switch" functions in this iteration as I did not understand how to use them effectively so I stuck to the code I understood for the sake of making the application functional. If I was able to make a second iteration of the application, I would have used "switch" statements in place of the "if-else" statements used.
+1. One improvement I could make to the code is replacing the large number of "if" and "else" statements with a "switch" statement loops and "breaks" instead. Not only would this clean up the code, but it would also speed up the function of the application and created less issues. I had a number of if-else statements, some of which being nested which created issues when testing and made it difficult to navigate the code when fixing the issue. If I were to make use of switch statements and more breaks throughout the code, I could have made a looping function (or rather better ones than what I made use of) which would allow for the same navigation function I created but with simpler code that would not only perform better but make maintenance and fixie bugs far easier. I had not included switch functions in this iteration as I did not understand how to use them effectively so I stuck to the code I understood for the sake of making the application functional. If I was able to make a second iteration of the application, I would have used switch statements in place of the numerous if-else statements used.
 
 2. The delete song option is limited and could be improved with a validation method. I intended to add a method to display if a song had multiple artists or would ask the user to enter the song and artist of the song they wished to delete (similar to the add a song method). However, due to complications with Visual Studio, catching Covid and having issues learning the code, I did not have the time to learn how to create and implement this feature. If I had the time, I would like to have made this a feature. It is possible I could give each song a unique serial/ ID number so they are each identifiable and unique in the system. However, I feel the prompt of asking the user to type in the name and artist of the song to be more user friendly. An ID number, however, would benefit the application and avoid possibilities of the application removing the wrong song by accident. Perhaps a system for the app using ID numbers and then a method for the user where they would enter the name and artist for the song could work. If it turned out the user has multiple songs and artists with similar names, a further option could be to have the application ask the user to pick from a displayed list so the user is able to work out which song it is they wish to delete. But this may be a limited function due to this application being a console application. Were it not a console app, icons of the band or the album the song is from could also prove useful identifiers for the user. 
 
-3. I would like to have added a liked playlist option. Creating and printing a list of songs the user has liked. It could be split into two menu options. Menu option one being the user assigning a like to their chosen song similar to how they would select a song to be deleted. Menu option 2
+3. I would like to have added a liked playlist option. Creating and printing a list of songs the user has liked. It could be split into two menu options. Menu option one being the user assigning a like to their chosen song similar to how they would select a song to be deleted. Menu option 2 being to display the songs that have the liked tag attached. I could use a similar method to the add a song function as well as leaving an option in the array list to allow a liked function to be applied. Possibly using a boolean to say "liked = true/ false", starting as false unless a user goes to a song and confirms it as liked and switching the value to true. Then when they wish to view their liked songs, the method could be based around displaying the list using a get function to print all of the songs with a liked = true value.
 
-4. I would have liked to alter the printing lists functions. Being able to have a user print the songs in an order of their choosing. 
+4. I would have liked to alter the printing lists functions. Being able to have a user print the songs in an order of their choosing. I know there were options like sort to help arrange an array list so it printed in numerical order as well as similar functions to sort lists into alphabetical order. Maybe I could have implemented this using get functions to pick out the number of plays integer and then used the sort function that way. Or create a function so the list is automatically sorted from highest plays to lowest. That way, the list always prints in order even with added songs or deleted songs. Given more time, I would have liked to have found out how to make this function possible. I know I could have manually entered the songs in numerical or alphabetical order, but that would not take newly added songs into account.
 
-5. Whilst I am happy I added the option to confirm the user's next steps when completing a chosen option by letting them delete or add another song instead of just returning to the main menu, I feel the prompts are a little messy. I could have used switch statement loops and breaks as opposed to "if-else", as previously mentioned, but could also have kept the choices consistent. The main menu choices being integers made sense; choose options 1-5. It also made sense for some of the other options for returning to the main menu or using that option again (such as the choices to add or delete another song) but options like returning to menu after printing the song list had "press any number". I could have changed that to a method where a user presses any key. I could also add an option for a user to return to the main menu if they misclicked an went into an option 
+5. Whilst I am happy I added the option to confirm the user's next steps when completing a chosen option by letting them delete or add another song instead of just returning to the main menu, I feel the prompts are a little messy. I could have used switch statement loops and breaks as opposed to if-else, as previously mentioned, but could also have kept the choices consistent. The main menu choices being integers made sense; choose options 1-5. It also made sense for some of the other options for returning to the main menu or using that option again (such as the choices to add or delete another song) but options like returning to menu after printing the song list had "press any number". I could have changed that to a method where a user presses any key. I could also add an option for a user to return to the main menu if they misclicked an went into an option. Prompting on the start of each option or an option to return to back track during each option in case of user error. I already created this function with if-else statements. I would just need to expand upon it or use a variation of a switch function.
