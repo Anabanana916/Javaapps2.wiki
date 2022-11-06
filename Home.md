@@ -1,19 +1,17 @@
 # CW1 Assessment (music sorting app): By Ana Elderton
 
 ## Introduction
-This wiki page can be copied and used as a template for the testing evidence required for the first CO452 Assessment 2022.
-Please make sure it has your name at the top, and alter any of the content below.
-Please remember if you do not show evidence of testing in this page then you will not get marks for any code that has not been tested.
+This page is to explain and demonstrate my submission for the CW1 Assessment
 
 ## Song List App
-This is a basic console application that will emulate the main features of a music streaming service such as Spotify or Apple Music. The basic application is able to store a list of song objects. Each song object can store the artist’s name, the song title and the current number of times the song has been played.  
+This is a basic console application that will emulate the main features of a music streaming service like Spotify. This application is able to store a list of song objects. Each song object can store the artist’s name, the song title and the current number of times the song has been played.  
   
 ## Main Features
-The application has the following features:
-1. Add a new song to the list of songs
-2. Remove a new song from the list of songs
-3. Print a list of all the songs stored
-4. Print a list of songs over a given number of plays
+The features of the application are as follows:
+1. Add a new song to the song list
+2. Remove a song from the song list
+3. Print a list of all the stored songs
+4. Print a list of songs over a number of plays determined by the user.
 
 ## Testing
 Insert sufficient screen shots to illustrate that all the features work.
@@ -71,7 +69,7 @@ a value that is not a valid integer.
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
 
-1. Improvement, Extension or limitation
+1. One improvement I could make to the code is replacing the large number of "if" and "else" statements with a "switch" statement instead. Not only would this clean up the code, but it would also speed up the function of the application. I had a number of if-else statements, some of which being nested which created issues when testing and made it difficult to navigate the code when fixing the issue. If I were to make use of switch statements and more breaks throughout the code, I could have made a looping function which would allow for the same navigation function I created but with simpler code that would not only perform better but make maintenance and fixie bugs far easier. I had not included switch functions in this iteration as I did not understand how to use them effectively so I stuck to the code I understood for the sake of making the application functional. If I was able to make a second iteration of the application, I would have used switch statements in place of the if-else statements used.
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
