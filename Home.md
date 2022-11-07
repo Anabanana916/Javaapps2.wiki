@@ -3,7 +3,7 @@
 ## Introduction
 This page is to explain and demonstrate my submission for the CW1 Assessment.
 
-In addition, I would like to state the reason for the sudden massive push update to the document was due to numerous pairing issues I faced with GitHub and Visual Studio. I was able to manually pair my personal computer's Visual Studio to GitHub but had issues with doing the same with the university's systems. I work around this, I copied my code from the university systems to my USB and then copied the code across to my PC. I copied across namely as a method of backing up my work but on this occasion to also show that I have been updating my work as I went instead of it being one massive update with only 1 push and no history.
+In addition, I would like to state the reason for the sudden massive push update to the document was due to numerous pairing issues I faced with GitHub and Visual Studio. I was able to manually pair my personal computer's Visual Studio to GitHub but had issues with doing the same with the university's systems. To work around this, I copied my code from the university systems to my USB and then copied the code across to my PC. I originally used this as a method of backing up my work, but to also show that I have been updating my work as I went instead of it being one massive update.
 
 ## Song List App
 This is a basic console application that will emulate the main features of a music streaming service like Spotify. This application is able to store a list of song objects. Each song object can store the artist’s name, the song title and the current number of times the song has been played.  
@@ -110,6 +110,13 @@ values that are not valid.
 | Picking neither | choice=0 | Error message | Return to Main Menu | else comment covers incorrect input and treats is as choice=no |
 | Picking neither | choice=cheese | Error message | Return to Main Menu | else comment covers incorrect input and treats is as choice=no |
 | Picking neither | choice=enter button | Error message | Error message | Try again |
+
+## Development Issues
+As mentioned at the start of this document, I had issues setting up my Visual Studio and linking it to my GitHub account. It would not automatically set up or let me push updates to GitHub, so I had to find other methods online. After a quick search, I found a way to manually pair my Visual Studio to my GitHub account by manually entering my username and password through commands on the Visual Studio console. This worked on my PC but I had the same issue but it would not pair up manually when I did my work at university. Instead, I used my USB (which was primarily used for backing up work) to transfer the code from the university to my PC. Which allowed me to push and commit updates to GitHub.
+
+Another issue I had was with the Delete Song method. If I were to add a new song to the playlist using the Add New Song method and then delete the song, the app would have a bug where it would not be able to find the path it's meant to take and look back through the system files.
+![image](https://user-images.githubusercontent.com/114746439/200295228-b2b17681-936d-415e-ac3e-c362c1d1e0c4.png)
+
 
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
