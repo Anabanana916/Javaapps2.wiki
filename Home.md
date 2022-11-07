@@ -17,23 +17,23 @@ The features of the application are as follows:
 
 ## Testing
 
-###Main menu:
+### Main menu: 
 ![image](https://user-images.githubusercontent.com/114746439/200312830-f415cc08-0dba-4d5f-a4bf-4cad9d568733.png)
 
-###Main Menu Print All Songs:
+### Main Menu Print All Songs:
 ![image](https://user-images.githubusercontent.com/114746439/200313091-ac321cfb-1af0-4391-80c8-1a7926f13420.png)
 
-###Add New Song:
+### Add New Song:
 ![image](https://user-images.githubusercontent.com/114746439/200314254-a9a407e7-4ead-49a0-8ea9-d7a4a0e7364b.png)
 
-###Delete Song:
+### Delete Song:
 ![image](https://user-images.githubusercontent.com/114746439/200315165-dc1d9857-db93-49ba-ab96-07888b1b697d.png)
 ![image](https://user-images.githubusercontent.com/114746439/200315240-eb9b27b5-afbf-4f16-b037-8d56b187b8a0.png)
 
-###Print Top Songs:
+### Print Top Songs:
 ![image](https://user-images.githubusercontent.com/114746439/200315367-e9e7e685-2e04-4d37-83b9-bb13ed924a4b.png)
 
-###Quit:
+### Quit:
 ![image](https://user-images.githubusercontent.com/114746439/200315601-36cea3fe-8ce8-4774-9505-1b28264e6aee.png)
 
 
