@@ -17,31 +17,25 @@ The features of the application are as follows:
 
 ## Testing
 
-### Main Menu
-![image](https://user-images.githubusercontent.com/114746439/200176135-99645307-9d50-4a18-b472-828c307b2a98.png)
+###Main menu:
+![image](https://user-images.githubusercontent.com/114746439/200312830-f415cc08-0dba-4d5f-a4bf-4cad9d568733.png)
 
-### Main Menu Print All Songs
-![image](https://user-images.githubusercontent.com/114746439/200176278-c91438d8-10d9-4aa2-ad70-e63c956a0713.png)
+###Main Menu Print All Songs:
+![image](https://user-images.githubusercontent.com/114746439/200313091-ac321cfb-1af0-4391-80c8-1a7926f13420.png)
 
-### Add Song
-![image](https://user-images.githubusercontent.com/114746439/200176362-400c4f77-7431-414e-9143-a8dbad01d17d.png)
+###Add New Song:
+![image](https://user-images.githubusercontent.com/114746439/200314254-a9a407e7-4ead-49a0-8ea9-d7a4a0e7364b.png)
 
-![image](https://user-images.githubusercontent.com/114746439/200176461-f9728fff-9abc-4eba-acc7-6178e47d8ed9.png)
+###Delete Song:
+![image](https://user-images.githubusercontent.com/114746439/200315165-dc1d9857-db93-49ba-ab96-07888b1b697d.png)
+![image](https://user-images.githubusercontent.com/114746439/200315240-eb9b27b5-afbf-4f16-b037-8d56b187b8a0.png)
 
-![image](https://user-images.githubusercontent.com/114746439/200176530-b3c08ac7-0b7f-4072-9365-4c8b63ab18fd.png)
+###Print Top Songs:
+![image](https://user-images.githubusercontent.com/114746439/200315367-e9e7e685-2e04-4d37-83b9-bb13ed924a4b.png)
 
-![image](https://user-images.githubusercontent.com/114746439/200176566-a7cf74cd-2067-4b63-b2f6-c9b773befd32.png)
+###Quit:
+![image](https://user-images.githubusercontent.com/114746439/200315601-36cea3fe-8ce8-4774-9505-1b28264e6aee.png)
 
-### Delete Song
-![image](https://user-images.githubusercontent.com/114746439/200176694-91b26619-4586-4ffd-be81-fc7f034b34a9.png)
-
-![image](https://user-images.githubusercontent.com/114746439/200176736-2d4e0930-55d6-4c1e-b128-207e0db53a0a.png)
-
-### Print Top Songs
-![image](https://user-images.githubusercontent.com/114746439/200177115-c8d48c5c-80ad-4e56-a29d-d76896b87f7b.png)
-
-### Quit Application
-![image](https://user-images.githubusercontent.com/114746439/200177641-ccbe33e8-5544-4a50-b683-510eee1bb4ac.png)
 
 ### Black Box Tests on Menu Choice
 
